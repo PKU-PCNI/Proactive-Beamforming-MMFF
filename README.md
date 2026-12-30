@@ -71,4 +71,10 @@ The above dataset structure is applicable to Uni-CSI scheme.  Due to the difficu
 
 It is noted that there may be some differences in the results of different training processes. 
 
+## Correction to Fig. 12
+
+In Fig. 12 of the published paper, the outage probability curve for image-aided predictive beamforming (I-PB) in the 16-antenna case (the middle panel) was inadvertently duplicated from the 8-antenna case. The corrected figure is given in fig12-outage-corrected.pdf.
+
+
+
 __Acknowledgement__: The code for this study was modified based on the source code provided by Muhammad Alrabeiah, Andrew Hredzak, and Ahmed Alkhateeb for their research: Millimeter Wave Base Stations with Cameras: Vision-Aided Beam and Blockage Prediction. We sincerely appreciate their efforts and help.
